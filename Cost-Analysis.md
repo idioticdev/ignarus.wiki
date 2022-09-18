@@ -3,6 +3,5 @@
 |Service | Price |
 |:---|---:|
 |Analytics | Free Trial |
-|Cloudflare Pages | Free |
-|Cloudflare Workers | Free |
+|Hosting | Free |
 |Domain | $30 /yr |
