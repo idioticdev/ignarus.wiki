@@ -2,6 +2,6 @@
 
 |Service | Price |
 |:---|---:|
-|Analytics | Free Trial |
+|Analytics | $10 /mo. |
 |Hosting | Free |
-|Domain | $30 /yr |
+|Domain | $12 /yr |
